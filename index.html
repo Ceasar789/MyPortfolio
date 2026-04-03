@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philip Ceasar Hermosa | Systems Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #121212;      
+            --accent: #c5a059;       
+            --bg-light: #f4f7f6;     
+            --text-main: #2d3436;
+            --text-muted: #636e72;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 100px 20px 60px;
+            text-align: center;
+            border-bottom: 6px solid var(--accent);
+        }
+
+        .header-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: -40px auto 50px;
+            padding: 0 20px;
+        }
+
+        section {
+            background: var(--white);
+            padding: 50px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #eee;
+            margin-left: 20px;
+        }
+
+        .profile-text strong {
+            color: var(--primary);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            border: 1px solid #f0f0f0;
+            padding: 30px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .project-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .project-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .view-repo {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .project-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .tech-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pill {
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            background: #f1f2f6;
+            color: var(--primary);
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .skills-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+        }
+
+        .skill-group h4 {
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .skill-group ul {
+            list-style: none;
+        }
+
+        .skill-group li {
+            font-size: 1rem;
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .skill-group li::before {
+            content: "•";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+        }
+
+        .contact-info a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            font-size: 0.8rem;
+            opacity: 0.5;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 30px 20px; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <h1>Philip Ceasar G. Hermosa</h1>
+        <p class="tagline">Systems Developer | BSIT</p>
+        <p style="opacity: 0.8; font-weight: 300;">An expert in delivering high-performance technical solutions through robust mobile and web architecture.</p>
+    </div>
+</header>
+
+<main>
+    <section id="about">
+        <h2>Professional Profile</h2>
+        <div class="profile-text">
+            <p>
+                I am a <strong>Results-Driven IT Specialist</strong> with a proven track record of developing functional, high-impact systems. By combining my academic excellence in Information Technology with years of disciplined experience in <strong>high-pressure service operations</strong>, I bring a unique perspective to software engineering—prioritizing both technical efficiency and end-user experience.
+            </p>
+            <br>
+            <p>
+                My expertise lies in the <strong>Flutter and PHP ecosystems</strong>, where I have successfully engineered everything from AI-integrated capstone portals to commercial-grade retail platforms. I am committed to writing <strong>clean, high-standard code</strong> that optimizes business processes and solves real-world administrative challenges.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Technical Solutions Portfolio</h2>
+        <div class="project-grid">
+            
+            <a href="https://github.com/Ceasar789/CAPSTONE1.git" target="_blank" class="project-card">
+                <h3>Smart-Edu Portal (Capstone)</h3>
+                <span class="view-repo">View Repository →</span>
+                <p>An advanced administrative ecosystem designed for Dela Paz National High School. Features AI-driven lesson generation and automated workflow modules to maximize faculty productivity.</p>
+                <div class="tech-pills">
+                    <span class="pill">PHP</span>
+                    <span class="pill">MySQL</span>
+                    <span class="pill">AI Integration</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/Ceasar789/monster_project.git" target="_blank" class="project-card">
+                <h3>Monster Energy Branded App</h3>
+                <span class="view-repo">View Repository →</span>
+                <p>A high-performance mobile application built with Flutter. Implements specialized UI/UX design and custom animations to reflect a premium brand identity across cross-platform environments.</p>
+                <div class="tech-pills">
+                    <span class="pill">Flutter</span>
+                    <span class="pill">Dart</span>
+                    <span class="pill">Mobile UI/UX</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/Ceasar789/Website.git" target="_blank" class="project-card">
+                <h3>Le Lux Commerce Platform</h3>
+                <span class="view-repo">View Repository →</span>
+                <p>A full-stack e-commerce architecture featuring secure payment logic, comprehensive inventory management, and a high-end consumer-facing catalog.</p>
+                <div class="tech-pills">
+                    <span class="pill">Full-Stack PHP</span>
+                    <span class="pill">Database Design</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/Ceasar789/https-github.com-Ceasar789-KIOSKIE.git" target="_blank" class="project-card">
+                <h3>KIOSKY Ordering System</h3>
+                <span class="view-repo">View Repository →</span>
+                <p>A self-service kiosk system optimized for rapid food-service environments. Engineered with rigorous logic to minimize ordering friction and maximize throughput.</p>
+                <div class="tech-pills">
+                    <span class="pill">System Logic</span>
+                    <span class="pill">UI Architecture</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/renzosuaa/votingSystem.git" target="_blank" class="project-card">
+                <h3>Secure Voting System</h3>
+                <span class="view-repo">View Repository →</span>
+                <p>Collaboratively engineered a secure digital voting platform focused on data integrity, user authentication, and real-time result tabulation.</p>
+                <div class="tech-pills">
+                    <span class="pill">Collaboration</span>
+                    <span class="pill">Security</span>
+                    <span class="pill">Data Handling</span>
+                </div>
+            </a>
+
+            <article class="project-card">
+                <h3>Motor Parts Management</h3>
+                <span class="view-repo">Local Development</span>
+                <p>An inventory tracking solution developed to manage complex stock levels, item categorization, and supply chain reporting for automotive retail.</p>
+                <div class="tech-pills">
+                    <span class="pill">Inventory Management</span>
+                    <span class="pill">MySQL</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Core Technical Competencies</h2>
+        <div class="skills-wrapper">
+            <div class="skill-group">
+                <h4>Software Development</h4>
+                <ul>
+                    <li>Intermediate PHP & MySQL</li>
+                    <li>Flutter & Dart (Cross-Platform)</li>
+                    <li>HTML5, CSS3, & JavaScript</li>
+                    <li>Full CRUD Implementation</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h4>Operations & Design</h4>
+                <ul>
+                    <li>UI/UX Design Fundamentals</li>
+                    <li>System Workflow Automation</li>
+                    <li>AI Prompt Engineering</li>
+                    <li>Technical Documentation</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h4>Infrastructure</h4>
+                <ul>
+                    <li>Basic Network Administration</li>
+                    <li>System Redundancy Planning</li>
+                    <li>Hardware Troubleshooting</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="contact-info">
+        <a href="mailto:philiphermosa087@gmail.com">philiphermosa087@gmail.com</a>
+        <a href="https://github.com/Ceasar789" target="_blank">GitHub Profile</a>
+    </div>
+    <p class="copyright">&copy; 2026 PHILIP CEASAR G. HERMOSA | BIÑAN, LAGUNA</p>
+</footer>
+
+</body>
+</html>
